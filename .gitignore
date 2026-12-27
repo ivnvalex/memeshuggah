@@ -216,3 +216,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# vendored Stable Audio 3 checkout (MLX runtime, weights, venv)
+third_party/
+
+# memeshuggah: datasets, model weights, generated audio
+data/*
+!data/README.md
+!data/memes/
+data/memes/*
+!data/memes/sample_prompts.txt
+!data/memes/STATS.md
+!data/lyrics/
+data/lyrics/*
+!data/lyrics/STATS.md
+checkpoints/
+outputs/
+experiments/bakeoff/**/*.wav
+experiments/bakeoff/**/*.png
+*.wav
+!docs/demo/*.wav
+*.flac
+*.mp3
+*.m4a
+*.ogg
