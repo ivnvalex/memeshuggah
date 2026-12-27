@@ -10,7 +10,7 @@ Demo, 20 s: "No God! Please No! Noooooooo!"
 
 The meme is sung over a djent arrangement: down-tuned palm-muted chugs, a steady drum backbone, harsh shouted
 vocals. Generation runs locally through [ACE Music V1 Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)
-by [ACE Music](https://acemusic.ai), with the custom trained memeshuggah LoRA adapter. Output is 48 kHz stereo.
+by [ACE Music](https://acemusic.ai), with the custom trained [memeshuggah LoRA adapter](https://huggingface.co/ivnvalex/memeshuggah). Output is 48 kHz stereo.
 Tested on Apple silicon.
 
 ```
