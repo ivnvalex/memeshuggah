@@ -4,9 +4,7 @@ Type a meme, get a short djent-flavoured audio clip.
 
 Demo, 20 s: "No God! Please No! Noooooooo!"
 
-<audio controls src="docs/demo/no-god-please-no.wav"></audio>
-
-[no-god-please-no.wav](docs/demo/no-god-please-no.wav)
+https://github.com/user-attachments/assets/10215897-1be9-4b77-b48d-74f36b6922a3
 
 The meme is sung over a djent arrangement: down-tuned palm-muted chugs, a steady drum backbone, harsh shouted
 vocals. Generation runs locally through [ACE Music V1 Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)
